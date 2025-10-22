@@ -1,4 +1,4 @@
-package crudpoo;
+package src.crudpoo;
 
 import java.util.Scanner;
 

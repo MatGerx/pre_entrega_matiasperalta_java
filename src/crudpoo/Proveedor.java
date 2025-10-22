@@ -1,4 +1,4 @@
-package crudpoo;
+package src.crudpoo;
 
 public class Proveedor {
 
